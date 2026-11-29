@@ -71,6 +71,6 @@ Desenvolvedor com foco em **Java e desenvolvimento back-end**, com conhecimentos
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=XLucas-Felipe&bg_color=100D0D&color=C9A227&line=A52A24&point=E76F39&area=true&area_color=8B0000&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity" />
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="DIVISER.svg" width="100%" alt="" />
 
 <!-- Futuramente, adicionar projetos e portfólio. -->
