@@ -56,21 +56,23 @@ Desenvolvedor com foco em **Java e desenvolvimento back-end**, com conhecimentos
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+
 ## GitHub Analytics
 
 <div align="center">
-  <a href="https://github.com/XLucas-Felipe">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=XLucas-Felipe&show_icons=true&hide_border=true&hide_rank=true&bg_color=100D0D&title_color=C9A227&text_color=E6DED6&icon_color=E76F39&custom_title=GitHub%20Stats" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/XLucas-Felipe?tab=repositories">
-    <img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XLucas-Felipe&layout=compact&hide_border=true&bg_color=100D0D&title_color=C9A227&text_color=E6DED6&custom_title=Top%20Languages" alt="Top Languages" />
-  </a>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=XLucas-Felipe&show_icons=true&hide_border=true&hide_rank=true&bg_color=100D0D&title_color=C9A227&text_color=E6DED6&icon_color=E76F39" alt="GitHub Stats"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XLucas-Felipe&layout=compact&hide_border=true&bg_color=100D0D&title_color=C9A227&text_color=E6DED6" alt="Top Languages"/>
 </div>
+
+<br>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=XLucas-Felipe&bg_color=100D0D&color=C9A227&line=A52A24&point=E76F39&area=true&area_color=8B0000&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=XLucas-Felipe&bg_color=100D0D&color=C9A227&line=8B0000&point=E76F39&area=true&hide_border=true" alt="Contribution Activity"/>
 </div>
 
-<img src="DIVISER.svg" width="100%" alt="" />
+<img src="DIVISER.svg" width="100%" alt=""/>
+
+
+
 
 <!-- Futuramente, adicionar projetos e portfólio. -->
