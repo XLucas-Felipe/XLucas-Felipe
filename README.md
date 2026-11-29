@@ -17,7 +17,7 @@
 
 ## Sobre mim
 
-Estudante de Análise e Desenvolvimento de Sistemas, com foco em **desenvolvimento Back-end Java**, bancos de dados, Inteligência Artificial e automação de processos.
+Estudante de Análise e Desenvolvimento de Sistemas, com foco em **desenvolvimento Back-end Java**, Inteligência Artificial e automação de processos.
 
 Busco desenvolver soluções funcionais, aplicar boas práticas de programação e aprimorar minhas competências técnicas por meio de projetos práticos.
 
