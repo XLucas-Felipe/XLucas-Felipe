@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="" alt="BANNER.png" width="100%" />
+  <img src="BANNER.png" alt="Banner" width="100%" />
 
   <h1>Lucas Felipe</h1>
 
