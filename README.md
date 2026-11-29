@@ -34,8 +34,6 @@ Desenvolvedor com foco em **Java e desenvolvimento back-end**, com conhecimentos
 
 ### Front-end
 
-![React](https://img.shields.io/badge/React-171414?style=for-the-badge&logo=react&logoColor=C9A227)
-![TypeScript](https://img.shields.io/badge/TypeScript-171414?style=for-the-badge&logo=typescript&logoColor=C9A227)
 ![JavaScript](https://img.shields.io/badge/JavaScript-171414?style=for-the-badge&logo=javascript&logoColor=C9A227)
 ![HTML5](https://img.shields.io/badge/HTML5-171414?style=for-the-badge&logo=html5&logoColor=C9A227)
 ![CSS3](https://img.shields.io/badge/CSS3-171414?style=for-the-badge&logo=css&logoColor=C9A227)
