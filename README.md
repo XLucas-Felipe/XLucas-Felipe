@@ -1,68 +1,78 @@
 
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h1 style="display: inline-block">Hello World!!</h1></summary>
+<div align="center">
+  <img src="./assets/banner.png" alt="Barad-dûr" width="100%" />
+
+  <h1>Lucas Felipe</h1>
+
+  <p><strong>Java Developer | Back-end Development</strong></p>
+
+  <a href="https://www.linkedin.com/in/lucas-felipe-7ba111406/">
+    <img src="https://img.shields.io/badge/LinkedIn-171414?style=for-the-badge&logo=linkedin&logoColor=C9A227" alt="LinkedIn" />
+  </a>
+
+  <p>Recife, Pernambuco · Brasil</p>
 </div>
-<p align="center">
-  <img height="300" align="right" src="https://giffiles.alphacoders.com/221/221222.gif" alt="Zenitsu GiF">
-</p>
-<p>
- Olá, eu sou o Lucas Felipe, desenvolvedor focado em Back-end Java com conhecimentos em ecossistemas Front-end.
 
-  - 🎓 **Formação:** Cursando Análise e Desenvolvimento de Sistemas (UNIT PE — Conclusão em 2028).
-  - 🚀 **Momento Atual:** Residente em TI no Porto Digital (Recife - PE).
-  <p> Venho dedicando meu tempo a construir projetos práticos para ganhar experiência real com código e aplicar o que estudo no dia a dia. </p> 
-</p>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-### 🛠️ Tecnologias e Ferramentas
+## Sobre mim
 
-* **Core Stack (Back-end):** Java
-* **Complementary Skills (Front-end):** React, TypeScript, JavaScript, HTML5, CSS3
-* **Ferramentas & Utilitários:** Git, GitHub, IntelliJ IDEA, Notion
+Desenvolvedor com foco em **Java e desenvolvimento back-end**, com conhecimentos em SQL e tecnologias front-end. Busco construir soluções funcionais, aplicar boas práticas de programação e desenvolver minha experiência por meio de projetos práticos.
 
-## 🌐 Conecte-se comigo:
-  
-<a href ="www.linkedin.com/in/lucas-felipe-7ba111406" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href ="#"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href ="#"> <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white"></a>
+- **Experiência:** Residente em TI no Porto Digital — Recife, PE.
+- **Formação:** Análise e Desenvolvimento de Sistemas — UNIT PE (conclusão prevista em 2028).
+- **Interesses:** desenvolvimento back-end, bancos de dados e engenharia de software.
 
-![VariableBee GitHub stats](https://github-readme-stats.vercel.app/api?username=XLucas-Felipe&show_icons=true&theme=dracula)
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-###  Minhas tecnologias
+## Tech Stack
 
-  <div style="flex-basis: 48%;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  </div>
+### Back-end & Database
 
-  ### Ferramentas que utilizo
+![Java](https://img.shields.io/badge/Java-171414?style=for-the-badge&logo=openjdk&logoColor=E76F39)
+![SQL](https://img.shields.io/badge/SQL-171414?style=for-the-badge&logoColor=C9A227)
 
-  <div style="flex-basis: 48%;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows8/windows8-original.svg" height="40" alt="css3 logo"  />
-  </div>
+### Front-end
 
+![React](https://img.shields.io/badge/React-171414?style=for-the-badge&logo=react&logoColor=C9A227)
+![TypeScript](https://img.shields.io/badge/TypeScript-171414?style=for-the-badge&logo=typescript&logoColor=C9A227)
+![JavaScript](https://img.shields.io/badge/JavaScript-171414?style=for-the-badge&logo=javascript&logoColor=C9A227)
+![HTML5](https://img.shields.io/badge/HTML5-171414?style=for-the-badge&logo=html5&logoColor=C9A227)
+![CSS3](https://img.shields.io/badge/CSS3-171414?style=for-the-badge&logo=css&logoColor=C9A227)
 
-## Portfólio:
-- Em produção....
--
+### Development Tools
 
+![Git](https://img.shields.io/badge/Git-171414?style=for-the-badge&logo=git&logoColor=E76F39)
+![GitHub](https://img.shields.io/badge/GitHub-171414?style=for-the-badge&logo=github&logoColor=C9A227)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-171414?style=for-the-badge&logo=intellijidea&logoColor=C9A227)
+![Notion](https://img.shields.io/badge/Notion-171414?style=for-the-badge&logo=notion&logoColor=C9A227)
 
-<p align="left">
-<img  align="center" alt="gif-anime" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"></p>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
+## Currently Learning
 
-  
+- Programação orientada a objetos com Java.
+- Consultas SQL e modelagem de bancos de dados.
+- Versionamento e organização de projetos com Git e GitHub.
+- Próximos tópicos: Spring Boot e desenvolvimento de APIs REST.
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## GitHub Analytics
+
+<div align="center">
+  <a href="https://github.com/XLucas-Felipe">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=XLucas-Felipe&show_icons=true&hide_border=true&hide_rank=true&bg_color=100D0D&title_color=C9A227&text_color=E6DED6&icon_color=E76F39&custom_title=GitHub%20Stats" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/XLucas-Felipe?tab=repositories">
+    <img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XLucas-Felipe&layout=compact&hide_border=true&bg_color=100D0D&title_color=C9A227&text_color=E6DED6&custom_title=Top%20Languages" alt="Top Languages" />
+  </a>
+</div>
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=XLucas-Felipe&bg_color=100D0D&color=C9A227&line=A52A24&point=E76F39&area=true&area_color=8B0000&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity" />
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<!-- Futuramente, adicionar projetos e portfólio. -->
