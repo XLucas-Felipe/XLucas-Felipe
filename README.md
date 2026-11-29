@@ -98,7 +98,7 @@ Atualmente, participo de um projeto do Porto Digital com a Accenture, voltado ao
 ## Estatísticas do GitHub
 
 <div align="center">
-  <img width="70%" src="https://github-readme-stats.vercel.app/api?username=XLucas-Felipe&show_icons=true&hide_border=true&hide_rank=true&bg_color=100D0D&title_color=C9A227&text_color=E6DED6&icon_color=E76F39&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20GitHub" alt="Estatísticas do GitHub"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=XLucas-Felipe&show_icons=true&hide_border=true&hide_rank=true&bg_color=100D0D&title_color=C9A227&text_color=E6DED6&icon_color=E76F39&locale=pt-br&card_width=500&hide_title=true&text_bold=false" alt="Estatísticas do GitHub"/>
 </div>
 
 <img src="DIVISER.svg" width="100%" alt=""/>
